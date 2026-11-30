@@ -18,7 +18,7 @@ Copy-Item .env.example .env.local
 pnpm dev
 ```
 
-Open http://localhost:3000. Local state lives under `.local/postgres/` and is ignored by Git. The development server creates/migrates the schema and inserts deterministic demo records on start. To apply a new migration and reseed explicitly, use `pnpm db:migrate` and `pnpm db:seed`.
+Open https://sparshitbhadwal98765-cmyk.github.io/first_site/ Local state lives under `.local/postgres/` and is ignored by Git. The development server creates/migrates the schema and inserts deterministic demo records on start. To apply a new migration and reseed explicitly, use `pnpm db:migrate` and `pnpm db:seed`.
 
 ## Demo accounts
 
